@@ -5,6 +5,8 @@ The initial 19-F NMR screening of a fluorinated library of fragment compounds (â
 
 The compound was then sent to DLS for soaking and tested by GCI and Thermal Shift Assay (TSA). A dose response GCI was observed for the hit and its Kd value determined to be around 102 ÂµM, but Tm shift was statistically insignificant in TSA. Crystal structure of the fragment hit was later obtained, and it showed binding to the adenine site making H-bond interactions with Ile11 and Asp10.
 
+![2025 02 03_7FI-1_20C_Equilibrium_Fit](https://github.com/user-attachments/assets/7b8a158c-bb34-4e0f-9a2a-914adb46d547)
+
 <a href="url"><img src="https://github.com/user-attachments/assets/0a04b3d5-7714-46d5-9f5c-1794f12f4aaf" align="centre" height="450" ></a>
 
 We are not planning to expand the structure of this hit.
