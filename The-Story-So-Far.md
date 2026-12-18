@@ -1,3 +1,6 @@
+This page is **mothballed** and has been included in the [main CHIKV MD repository](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/wiki).
+
+
 The initial 19-F NMR screening of a fluorinated library of fragment compounds (≈ 500) led to the identification of a hit.
 
 <a href="url"><img src="https://github.com/user-attachments/assets/95cbb968-fd17-43c5-9794-afb8dd335749" align="centre" width="450" ></a>
