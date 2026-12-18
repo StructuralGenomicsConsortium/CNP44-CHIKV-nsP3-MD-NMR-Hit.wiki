@@ -1,1 +1,3 @@
+This page is **mothballed** and has been included in the [main CHIKV MD repository](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/wiki).
+
 Purified C-terminally biotinylated CHIKV Nsp3MD protein was immobilised (immobilisation level usually around 5000 - 6000 pg/mm2) onto a CreOptix PCH-STA chip with a continuous flow of Running Buffer (0.97x HBS-T+ 2.44% DMSO = 10mM HEPES pH 7.2 – 7.5 , 150mM NaCl, 0.05% v/v Tween 20) at 10 µL/min at 20°C. Analytes diluted in Running Buffer with the same final DMSO% to different concentrations were injected into the flow channel at 30 µL/min (association and dissociation time = 1 min) at 20°C. Changes in surface density was measured over time for each injection.
